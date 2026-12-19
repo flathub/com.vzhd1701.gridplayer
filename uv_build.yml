@@ -6,13 +6,13 @@ build-commands:
     --prefix=${FLATPAK_DEST} "uv_build" --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/66/8c/11a5de9b9be1eca3b99004bfb89a5584816ffa596d399bf6fa0dc3ac6cd5/uv_build-0.13.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
-    sha256: cb1d63c6b2320ff01f25132f2d8f853c477a16253fee376518ef930873d94986
+    url: https://files.pythonhosted.org/packages/b3/58/f95c51392fa074c383b947680fda92ab3cfdf9e6164c640b4b974ef5af59/uv_build-0.14.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+    sha256: 3f609ef151cd58cb8e604f99c64248279fd3c4e07a42ff08af5c9558cdcecbe3
     only-arches:
       - x86_64
   - type: file
-    url: https://files.pythonhosted.org/packages/32/3c/6f99d817d4a8e43311ce4d27df25dccb796ae00e0c4271ad45f938e3823a/uv_build-0.13.10-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl
-    sha256: fefa258ea56f462226161a03a3e83dd818c76b497d9e65a65978a128865f25c5
+    url: https://files.pythonhosted.org/packages/54/13/fd49efd530a3f2db43b4d9c4b17444c4a2e6547c50aecc0f11c327e98b7a/uv_build-0.14.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.musllinux_1_1_aarch64.whl
+    sha256: 243f57168e7758a2914db5064c8c8a7ef5b18646010be4f6f2b65fe2950256e7
     only-arches:
       - aarch64
 cleanup:

@@ -22,7 +22,10 @@ finish-args:
 - "--filesystem=xdg-run/gvfs"
 # Screen inhibit
 - "--talk-name=org.freedesktop.ScreenSaver"
-# Tray icon, and its note that the player is still running
+# Media keys in the background: a Flatpak may own
+# org.mpris.MediaPlayer2.com.vzhd1701.gridplayer.* without asking
+# Tray icon. Its note that the player is still running goes through the
+# notification portal: Flathub refuses org.freedesktop.Notifications
 - "--talk-name=org.kde.StatusNotifierWatcher"
 # Disable annoying warnings
 # Qt: Session managment error: Could not open network socket
@@ -60,4 +63,4 @@ modules:
   sources:
   - type: git
     url: https://github.com/vzhd1701/gridplayer-flatpak.git
-    commit: 55b133280dc44f682d9f776ce9eafe540caaa9a5
+    commit: 31aecc8c048ffe361c0a425c2e1dc912fed22c91
